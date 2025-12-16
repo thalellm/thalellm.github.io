@@ -1,0 +1,351 @@
+*{box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+.b{
+  text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    padding: 8px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #4a211d;
+    color: #ffffff;
+}
+.b .logo{
+    height: 80px;
+    width: 80px;
+}
+.b .iniciar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #a68886;
+    color: #4a211d;
+    height: 50px;
+    width: 190px;
+    border-radius: 150px
+}
+.b .registrar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F8CB8F;
+    color: #4a211d;
+    height: 50px;
+    width: 190px;
+    border-radius: 150px
+}
+.b a {
+    color: #ffffff;
+    text-decoration: none;
+}
+  .carousel-caption {
+    position: absolute;
+    left: 10%;
+    right: auto;
+    bottom: 20%;
+    text-align: left;
+    max-width: 600px;
+  }
+  
+  .carousel-caption h1 {
+    text-align: start;
+    font-weight: 700;
+    color: #ffffff;
+  }
+  
+  .carousel-caption p {
+    text-align: start;
+    color: #ffffff;
+    border-left: 4px solid #ffffff;
+    padding-left: 15px;
+  }
+.misionvision{
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.cajaizq, .cajaderch {
+  width: 50%;
+  height: 100vh;  
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 60px 60px;
+}
+
+.cajaizq {
+  background-color: #8f5b4c;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.cajaderch {
+  background-color: #4a211d;
+  align-items: flex-start; 
+  text-align: left; 
+}
+
+.contenido {
+  max-width: 80%; 
+  margin-top: 60px;
+}
+
+.titulo {
+  color: white;
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.misionvision p {
+  color: #F7CA8F;
+  font-size: 1.3rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.v {
+  width: 605;
+  height: 523;
+  align-self: center;
+  margin-top: auto;
+
+}
+.m {
+  width: 605;
+  height: 540;
+  align-self: center;
+  margin-top: auto;
+  margin-bottom: 40px;
+
+}
+
+.cards{
+  min-height: 100vh;
+  width: 100%;
+  background-color: rgb(255, 255, 255);
+  color: #ffffff;
+  padding: 30px 0%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 47px;
+  flex-wrap: wrap;
+}
+.tarjeta{ 
+  background-color: #251918;
+  width: 406px;
+  max-width: 90%;
+}
+.plazos{
+  background-color: #4a211d;
+  color: #ffffff;
+  width: 100%;
+  height: 91px;
+  padding: 20px 15px;
+}
+.descripcion {
+  height: 285px;
+  background-color: #8f5b4c;
+  color: #ffffff;
+  padding: 20px 25px;
+  line-height: 1.6;
+  flex-grow: 1; 
+  text-align: center;
+}
+.imagen-plazo {
+  width: 100%;
+  height: 289px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+.footer{
+  background: radial-gradient(circle at top, #3a1e1a, #1a0e0c);
+  color: white;
+  padding: 40px 5%;
+  text-align: center;
+}
+
+.footer-logo{
+  width: 120px;
+  margin: 0 auto 20px;
+  display: block;
+}
+
+.footer-line{
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.6);
+  margin: 20px auto 40px;
+  width: 90%;
+}
+
+.footer-content{
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.legal{
+  min-width: 220px;
+}
+
+.legal h4{
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.legal p{
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.social{
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+}
+
+.footer-bottom{
+  margin-top: 50px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+.footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+@media (max-width: 720px) {
+
+  .b{
+    flex-direction: column;
+    gap: 15px;
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .b .logo{
+    width: 60px;
+    height: 60px;
+  }
+
+  .b .iniciar,
+  .b .registrar{
+    width: 160px;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .carousel-caption{
+    position: absolute;
+    left: 5%;
+    right: 5%;
+    bottom: 10%;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .carousel-caption h1{
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .carousel-caption p{
+    font-size: 0.95rem;
+    text-align: center;
+    border-left: none;
+    border-top: 3px solid #ffffff;
+    padding-left: 0;
+    padding-top: 10px;
+    margin-top: 10px;
+  }
+
+  .misionvision{
+    flex-direction: column;
+    height: auto;
+  }
+
+  .cajaizq,
+  .cajaderch{
+    width: 100%;
+    height: auto;
+    padding: 40px 25px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .contenido{
+    max-width: 100%;
+    margin-top: 20px;
+  }
+
+  .titulo{
+    font-size: 2.2rem;
+  }
+
+  .misionvision p{
+    font-size: 1.05rem;
+  }
+
+  .v,
+  .m{
+    width: 100%;
+    height: auto;
+    max-width: 350px;
+    margin: 30px auto 0;
+  }
+
+  .cards{
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .tarjeta{
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .plazos{
+    font-size: 1.2rem;
+    height: auto;
+  }
+
+  .descripcion{
+    height: auto;
+    font-size: 0.95rem;
+  }
+
+  .imagen-plazo{
+    height: 220px;
+  }
+
+  .footer-content{
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .legal{
+    min-width: 100%;
+  }
+
+  .social{
+    justify-content: center;
+  }
+}

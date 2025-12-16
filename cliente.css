@@ -1,0 +1,313 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.b{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    padding: 8px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #4a211d;
+    color: #ffffff;
+}
+.b .logo{
+    height: 80px;
+    width: 80px;
+}
+.b .iniciar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #a68886;
+    color: #4a211d;
+    height: 50px;
+    width: 190px;
+    border-radius: 150px
+}
+.b .registrar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F8CB8F;
+    color: #4a211d;
+    height: 50px;
+    width: 190px;
+    border-radius: 150px
+}
+.b a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.header22{
+  position: relative;
+  height: 100%;
+  color: white;
+  z-index: -1;
+}
+.background-image {
+  position: absolute;
+  inset: 0;
+  background-image: url(Recursos/ini.png);
+  background-size: cover;
+  background-position: center;
+  z-index: -1; 
+  }
+.up, .textohed {
+  position: relative;
+  z-index: 1; 
+  color: white;
+}
+.up{
+  width: 100%;
+  height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.textohed {
+  text-align: center;
+  height: 100px;
+}
+.textohed h1{
+    color: #f7ca8f;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.textohed p{
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.tarjetas{
+    background-color:#3a2c2c;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding-top: 100px;    
+    padding-bottom: 40px;
+}
+
+.box1{
+    width: 450px;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    background-color: #3a2c2c;
+}
+.igg{
+    width: 350px;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.cel{
+    width: 350px;
+    height: 100px;
+    display: flex;
+    color: #f7ca8f;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.texto{
+    width: 350px;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+    background-image: url(Recursos/cel.png);
+    background-position: center;
+    background-size: cover;
+}
+.box2{
+    width: 450px;
+    height: 168px;
+    background-color: #f7ca8f;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.box1 p {
+    color: #96342b;
+}
+.cki{
+    background-color: #3a2c2c;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding-top: 0px;    
+    padding-bottom: 100px;  
+}
+
+.boton{
+    width: 400px;
+    height: 60px;
+    border-radius: 30px;
+    background-color: #96342b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+
+}
+.footer{
+  background: radial-gradient(circle at top, #3a1e1a, #1a0e0c);
+  color: white;
+  padding: 40px 5%;
+  text-align: center;
+}
+
+.footer-logo{
+  width: 120px;
+  margin: 0 auto 20px;
+  display: block;
+}
+
+.footer-line{
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.6);
+  margin: 20px auto 40px;
+  width: 90%;
+}
+
+.footer-content{
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.legal{
+  min-width: 220px;
+}
+
+.legal h4{
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.legal p{
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.social{
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+}
+
+.footer-bottom{
+  margin-top: 50px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+@media (max-width: 720px) {
+
+
+  .b{
+    flex-direction: column;
+    gap: 15px;
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .b .logo{
+    width: 60px;
+    height: 60px;
+  }
+
+  .b .iniciar,
+  .b .registrar{
+    width: 160px;
+    height: 45px;
+    font-size: 14px;
+  }
+
+
+  .up{
+    height: auto;
+    padding: 80px 20px;
+  }
+
+  .textohed{
+    height: auto;
+  }
+
+  .textohed h1{
+    font-size: 26px;
+  }
+
+  .textohed p{
+    font-size: 16px;
+  }
+
+
+  .tarjetas{
+    flex-direction: column;
+    gap: 35px;
+    padding: 60px 20px 40px;
+  }
+
+  .box1,
+  .box2{
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+  }
+
+  .igg,
+  .texto,
+  .cel{
+    width: 100%;
+    height: auto;
+  }
+
+  .texto{
+    min-height: 400px;
+  }
+
+  .boton{
+    width: 100%;
+    max-width: 300px;
+    height: 55px;
+    font-size: 16px;
+  }
+
+  .cki{
+    padding-bottom: 60px;
+  }
+
+  .footer-content{
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .legal{
+    min-width: 100%;
+  }
+
+  .social{
+    justify-content: center;
+  }
+}
